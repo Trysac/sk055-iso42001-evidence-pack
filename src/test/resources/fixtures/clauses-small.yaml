@@ -1,0 +1,13 @@
+# Small clause data for tests. data only, never executed.
+clauses_verified: 2026-12-03
+clauses:
+  - id: 5.2
+    title: AI policy
+    summary: The organization sets and communicates an AI policy.
+    owner_role: Top management
+    keywords: policy
+  - id: 6.1.2
+    title: AI risk assessment
+    summary: The organization assesses AI risks with a repeatable process.
+    owner_role: Risk lead
+    keywords: risk-assessment

@@ -1,47 +1,63 @@
 # iso42001-evidence-pack
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![CI](https://github.com/Trysac/sk055-iso42001-evidence-pack/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/sk055-iso42001-evidence-pack/actions/workflows/ci.yml)
+Deterministic Scala CLI (`aimspack`) that builds an ISO/IEC 42001 AI management system pack from an `aims.yaml`: scope, AI policy and an evidence register mapped to clauses, with gaps.
 
-Build an ISO/IEC 42001 AI management system pack: scope, AI policy and an evidence register mapped to clauses, with gaps. Not legal or certification advice; clause data carries a verification date
-
-## Problem
-
-Describe in two or three sentences the concrete problem this utility solves, who hits it, and what
-they do today without it. Replace this paragraph when the first real feature lands.
+Not legal advice. Clause data last verified 2026-12-03 (re-check before each delivery). It does not certify conformity and does not replace a certification audit; findings and gaps need a human review. Only own summaries of the clause structure are included, never the text of the standard.
 
 ## Install
 
-Maven coordinates `io.github.trysac:iso42001-evidence-pack_3` (Scala 3). Until it is published to Maven
-Central, build it from a release tag through JitPack (`https://jitpack.io`), then declare in
-`build.sbt`:
+Requires JDK 21 and sbt.
 
-```scala
-libraryDependencies += "io.github.trysac" %% "iso42001-evidence-pack" % "0.1.0"
+```sh
+sbt compile
 ```
 
-Requires Scala 3.9 or newer and Java 21 or newer. No dependencies outside the Scala standard
-library.
+The free skill in `skill/iso42001-evidence-pack/` works without building anything: `sh scripts/gaps.sh aims.yaml`.
 
 ## Usage
 
-```scala
-import io.github.trysac.iso42001_evidence_pack.Text
-
-// normalize trims surrounding whitespace and lower-cases the text.
-val name = Text.normalize("  Hello World ") // "hello world"
-
-// Blank input is rejected explicitly instead of returning an empty string.
-Text.normalize("   ") // throws BlankInputException ("input is blank")
+```sh
+sbt "run scope aims.yaml --format md"
 ```
 
-## Documentation
+With an `aims.yaml` holding `organization: Example Co` and a `scope.boundaries` entry, the output is:
 
-- [Architecture](docs/ARCHITECTURE.md) and [decisions](docs/decisions/)
-- [Testing](docs/TESTING.md) and [security](docs/SECURITY.md)
-- [Project record](docs/PROJECT.md) and [stack](docs/STACK.md)
-- [Changelog](CHANGELOG.md) and [contributing guide](CONTRIBUTING.md)
+```text
+# AI management system scope
 
-## License
+> Not legal advice. This pack does not certify conformity to ISO/IEC 42001; it needs human review and a certification body.
 
-[MIT](LICENSE) (c) 2026 Miguel Gomez
+Regulation data last verified: 2026-12-03 (clauses_verified: 2026-12-03)
+
+## Organization
+
+Example Co
+
+## Boundaries
+
+Support product AI features
+
+## Context
+
+(not stated)
+
+## Interested parties
+
+- (none)
+
+## AI systems
+
+- (none)
+
+## Findings
+
+- SK055-R03 (ai_systems): No inventory of AI systems is listed.
+```
+
+Commands: `scope`, `policy`, `register --today DATE [--repo DIR]` (`--today` is required for R07) and `rules`; all take `--format json|md`. See `docs/usage.md` and `docs/rules.md`.
+
+## Exit codes
+
+- `0`: no findings and no gaps.
+- `1`: findings or gaps.
+- `2`: usage or input error (bad flag, unreadable or invalid YAML).

@@ -1,0 +1,139 @@
+# Clause structure of ISO/IEC 42001 with own short summaries. data only, never executed.
+# Not legal advice. The text of the standard is not reproduced.
+clauses_verified: 2026-12-03
+clauses:
+  - id: 4.1
+    title: Context of the organization
+    summary: Identify the external and internal issues that affect the AI management system.
+    owner_role: AIMS manager
+    keywords: context
+  - id: 4.2
+    title: Needs of interested parties
+    summary: List the interested parties and their requirements relevant to AI.
+    owner_role: AIMS manager
+    keywords: interested, stakeholder
+  - id: 4.3
+    title: Scope of the AI management system
+    summary: State the boundaries and applicability of the system.
+    owner_role: AIMS manager
+    keywords: scope
+  - id: 4.4
+    title: AI management system
+    summary: Establish, run and improve the management system and its processes.
+    owner_role: AIMS manager
+    keywords: aims, management-system
+  - id: 5.1
+    title: Leadership and commitment
+    summary: Top management shows commitment and supplies direction and resources.
+    owner_role: Top management
+    keywords: leadership, commitment
+  - id: 5.2
+    title: AI policy
+    summary: Top management sets, documents and communicates an AI policy.
+    owner_role: Top management
+    keywords: policy
+  - id: 5.3
+    title: Roles and responsibilities
+    summary: Assign and communicate roles, responsibilities and authorities.
+    owner_role: Top management
+    keywords: roles, raci, responsibilit
+  - id: 6.1
+    title: Actions to address risks and opportunities
+    summary: Plan actions for the risks and opportunities of the system.
+    owner_role: Risk lead
+    keywords: risk
+  - id: 6.1.2
+    title: AI risk assessment
+    summary: Define and apply a repeatable process to assess AI risks.
+    owner_role: Risk lead
+    keywords: risk-assessment, risk_assessment
+  - id: 6.1.3
+    title: AI risk treatment
+    summary: Select treatments for assessed risks and record the decisions.
+    owner_role: Risk lead
+    keywords: treatment
+  - id: 6.1.4
+    title: AI system impact assessment
+    summary: Assess the impact of each AI system on people and society.
+    owner_role: Risk lead
+    keywords: impact
+  - id: 6.2
+    title: AI objectives
+    summary: Set measurable AI objectives and plan how to reach them.
+    owner_role: AIMS manager
+    keywords: objective
+  - id: 6.3
+    title: Planning of changes
+    summary: Plan changes to the management system in a controlled way.
+    owner_role: AIMS manager
+    keywords: change
+  - id: 7.1
+    title: Resources
+    summary: Provide the resources the system needs.
+    owner_role: Top management
+    keywords: resource, budget
+  - id: 7.2
+    title: Competence
+    summary: Make sure the people involved are competent for their tasks.
+    owner_role: HR lead
+    keywords: competence, training
+  - id: 7.3
+    title: Awareness
+    summary: Make people aware of the policy and their contribution.
+    owner_role: HR lead
+    keywords: awareness
+  - id: 7.4
+    title: Communication
+    summary: Define internal and external communication about the system.
+    owner_role: AIMS manager
+    keywords: communication
+  - id: 7.5
+    title: Documented information
+    summary: Create, update and control the documented information required.
+    owner_role: AIMS manager
+    keywords: documented, document-control
+  - id: 8.1
+    title: Operational planning and control
+    summary: Plan, implement and control the processes that run the AI systems.
+    owner_role: Engineering lead
+    keywords: operation, runbook
+  - id: 8.2
+    title: AI risk assessment in operation
+    summary: Run the risk assessment at planned intervals and on change.
+    owner_role: Risk lead
+    keywords: risk-assessment
+  - id: 8.3
+    title: AI risk treatment in operation
+    summary: Implement the risk treatment plan and keep the results.
+    owner_role: Risk lead
+    keywords: treatment
+  - id: 8.4
+    title: AI system impact assessment in operation
+    summary: Run and keep impact assessments for each AI system.
+    owner_role: Risk lead
+    keywords: impact
+  - id: 9.1
+    title: Monitoring and evaluation
+    summary: Decide what to monitor and measure and evaluate the results.
+    owner_role: AIMS manager
+    keywords: monitoring, metrics
+  - id: 9.2
+    title: Internal audit
+    summary: Audit the system at planned intervals and keep the reports.
+    owner_role: Internal auditor
+    keywords: audit
+  - id: 9.3
+    title: Management review
+    summary: Top management reviews the system at planned intervals.
+    owner_role: Top management
+    keywords: management-review, review
+  - id: 10.1
+    title: Continual improvement
+    summary: Keep improving the suitability and effectiveness of the system.
+    owner_role: AIMS manager
+    keywords: improvement
+  - id: 10.2
+    title: Nonconformity and corrective action
+    summary: React to nonconformities, correct them and record the actions.
+    owner_role: AIMS manager
+    keywords: nonconformity, corrective

@@ -1,0 +1,26 @@
+# Inert sample, never executed: a complete aims.yaml used by the tests.
+organization: Example Co
+as_of: 2026-12-10
+scope:
+  boundaries: All AI features of the Example Co support product; internal HR tools are out of scope.
+  context: Sells AI assisted ticket triage to enterprise customers.
+interested_parties:
+  - Enterprise customers
+  - Regulators
+ai_systems:
+  - name: Ticket triage model
+    purpose: Routes support tickets
+policy:
+  management_commitment: Top management commits to the AI policy and to continual improvement of the system.
+  objectives:
+    - Keep triage errors reviewed
+risk_assessment:
+  method: Yearly AI risk workshop
+controls:
+  - id: C-01
+    owner: Head of Engineering
+  - id: C-02
+    owner: Data protection lead
+review:
+  plan: Quarterly management review
+  next_date: 2027-03-01

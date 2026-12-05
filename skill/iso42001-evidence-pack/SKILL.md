@@ -1,6 +1,8 @@
 ---
 name: iso42001-evidence-pack
 description: "Build an ISO/IEC 42001 AI management system pack: scope, AI policy and an evidence register mapped to clauses, with gaps. Not legal or certification advice; clause data carries a verification date. Use when drafting an ISO/IEC 42001 AI policy, scope or evidence register."
+metadata:
+  version: "1.0.0"
 ---
 
 # ISO/IEC 42001 evidence pack (Lite)
@@ -14,6 +16,14 @@ Not legal advice. Clause data last verified 2026-12-03; re-check before each del
 - "What evidence do I have for clause 6?"
 - "Prepare the AI risk register."
 - An `aims.yaml` file is present.
+
+## When NOT to use
+
+- A certification decision or audit opinion: the pack prepares evidence; a certification body decides.
+- EU AI Act risk classification: use eu-ai-act-classification-dossier.
+- Mapping to the NIST AI RMF for a customer questionnaire: use nist-ai-rmf-control-map.
+- SOC 2 trust criteria: use soc2-evidence-map.
+- Writing the team rules for AI-assisted coding: use ai-usage-policy-provenance.
 
 ## Agent flow
 
